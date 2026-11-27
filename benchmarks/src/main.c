@@ -23,8 +23,13 @@ int main() {
     // USER CUSTOM CODE GOES HERE
     // ==========================================
     
+    int a, b, sum, diff;
     
-    
+    a = 4;
+    b = 6;
+    sum = a + b;
+    diff = a - b;
+  
     // ==========================================
     // PROGRAM TERMINATION AND EXIT
     // ==========================================
